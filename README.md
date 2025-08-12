@@ -4,7 +4,7 @@
 This is my **DevOps Internship Task 6** project, where I hosted a simple HTML + CSS static website using **GitHub Pages**.
 
 ## 🚀 Live Website
-🔗 [Click here to view my live site](https://<your-username>.github.io/Devops-Task-6/)
+🔗 [Click here to view my live site](https://satheesh-dev.github.io/Devops-Task-6/)
 
 ## 🛠 Technologies Used
 - HTML5
@@ -27,7 +27,8 @@ This is my **DevOps Internship Task 6** project, where I hosted a simple HTML + 
 5. Accessed the live website via the link provided by GitHub Pages.
 
 ## 📸 Screenshot
-*(Add a screenshot of your site here after deployment)*
+<img width="1919" height="957" alt="image" src="https://github.com/user-attachments/assets/038134ea-545e-4bd1-abc8-3ec19b8c7175" />
+
 
 ## 🧑‍💻 Author
 - **Satheesh**
